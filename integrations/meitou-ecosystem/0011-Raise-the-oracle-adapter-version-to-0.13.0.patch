@@ -8,7 +8,6 @@ Ping's plugin_version follows the KenshiOracle protocol release the adapter impl
 adapter answers busy, like the native probe, to a run_until asked while another one runs. No other
 change.
 
-Co-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>
 ---
  docs/oracle.md                                | 2 +-
  src/Meitou.Game/Oracle/OracleProtocol.cs      | 2 +-

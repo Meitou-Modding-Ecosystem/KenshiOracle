@@ -49,7 +49,6 @@ null order on Meitou (324 of 2338 character checkpoints against 1933 on
 the original), and every 0.4 value with a save key equalled the save at
 load on both engines (Observed).
 
-Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
 (cherry picked from commit 04ee133f7f87aa1de73b83a355418ed29fa4c533)
 ---
  docs/oracle.md                                |  35 +-

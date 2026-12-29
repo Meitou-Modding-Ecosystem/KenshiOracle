@@ -19,7 +19,6 @@ docs/scene-setup.md, adapter 0.11.0). Nothing calls them without
 - OracleSetupTests: the relation swap, the unchanged war flag, paused
   visibility and the bracket refusals.
 
-Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
 (cherry picked from commit c0b65c49e65cfbd68d3743469d2367827a2e7693)
 ---
  src/Meitou.Data/Gameplay/FactionRelations.cs  | 19 ++++

@@ -17,7 +17,6 @@ The capture stays read-only; a test pins plain, scaled, worn, stump,
 worn-away, NaN, infinite and above-cap parts and checks that the state
 hash is unchanged. order stays null.
 
-Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
 (cherry picked from commit 0ee8ce6669be52824c632a74dff741aa0286bb84)
 ---
  docs/oracle.md                                | 18 +++++++--

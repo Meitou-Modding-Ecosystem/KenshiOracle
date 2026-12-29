@@ -7,8 +7,6 @@ Subject: [PATCH] Oracle loads named saves from Meitou's save folder, then the
 Adapter 0.14.1: ping reports save_roots (Meitou's saves, then the original's
 or the --load parent); load_save takes the first root holding the save.
 
-Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
-Claude-Session: https://claude.ai/code/session_012iW1fC5MgMJ7rLVxjnLhym
 ---
  src/Meitou.Game/GameHost.Oracle.cs            | 30 +++++++++++++++++--
  src/Meitou.Game/Oracle/OracleProtocol.cs      |  2 +-

@@ -45,7 +45,6 @@ is the 69-case copy of KenshiOracle schema/canonical-vectors.json
 (four 0.4 cases appended, the 65 earlier cases byte-identical) with its
 pin updated.
 
-Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
 (cherry picked from commit 681f9f5a7c1afd2dd9d74fdd09f2d4be8cfaba8a)
 ---
  docs/oracle.md                                |  37 +-

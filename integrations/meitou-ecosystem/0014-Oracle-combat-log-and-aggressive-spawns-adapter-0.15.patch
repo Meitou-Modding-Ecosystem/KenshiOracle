@@ -8,8 +8,6 @@ part, damage, absorbed, weapons) and per down, wake, death and severed limb,
 read from the display-only hit feed between ticks. setup_spawn_squad takes
 aggro, which gives the squad the attack-enemies goal so fights run to the end.
 
-Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
-Claude-Session: https://claude.ai/code/session_012iW1fC5MgMJ7rLVxjnLhym
 ---
  src/Meitou.Game/GameHost.Oracle.cs            |   2 +
  src/Meitou.Game/GameHost.OracleSetup.cs       |  71 +++++-

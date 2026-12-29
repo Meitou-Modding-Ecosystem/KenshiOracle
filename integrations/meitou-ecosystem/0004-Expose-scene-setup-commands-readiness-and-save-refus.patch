@@ -31,7 +31,6 @@ adapter 0.11.0) behind --oracle.
   gate, the probe-load rule, readiness keys, spawn keys, the ping
   version and the player-faction spawn refusal.
 
-Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
 (cherry picked from commit ea6e8a657999b5851d008b97e32b348b7a34d787)
 ---
  docs/oracle.md                                |  65 +-
