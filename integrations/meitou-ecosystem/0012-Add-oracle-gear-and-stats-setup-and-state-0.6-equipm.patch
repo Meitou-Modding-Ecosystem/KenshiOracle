@@ -9,8 +9,6 @@ crossbows and armour (quality, or a weapon's maker, model and level);
 setup_set_stats sets stored stats by their state 0.4 keys. State 0.6
 adds each character's equipment rows.
 
-Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
-Claude-Session: https://claude.ai/code/session_012iW1fC5MgMJ7rLVxjnLhym
 ---
  src/Meitou.Game/GameHost.OracleSetup.cs       | 180 +++++++++++++++++-
  src/Meitou.Game/Oracle/OracleProtocol.cs      |   2 +-

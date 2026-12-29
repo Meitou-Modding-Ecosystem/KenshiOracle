@@ -25,7 +25,6 @@ the exact 0.2 keys and 0.3 canonical ordering. The shared canonical
 fixture is the public 65-case copy, three 0.3 cases included, and its
 pin is refreshed to that identity.
 
-Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
 (cherry picked from commit 41080c31c414aa67661ea3151f381ff4f74438ab)
 ---
  docs/oracle.md                                |  19 +-

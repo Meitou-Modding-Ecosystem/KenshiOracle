@@ -6,7 +6,6 @@ Subject: [PATCH 10/12] Raise the oracle adapter version to 0.12.0
 Ping's plugin_version follows the KenshiOracle protocol release the adapter implements; KenshiOracle
 0.12.0 adds states 0.3 to 0.5, which patches 0006 to 0009 implement. No other change.
 
-Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
 (cherry picked from commit dacb404a6d981b28f8a512c0bf9c2446702af343)
 ---
  docs/oracle.md                                | 2 +-

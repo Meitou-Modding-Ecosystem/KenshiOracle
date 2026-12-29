@@ -17,8 +17,6 @@ What remains is the check: two tests on a captive sweep (the worker's 0.5 goal i
 while it runs, and its mind's goal again once the job is over) and the adapter's documentation.
 0.1 to 0.4 output is unchanged.
 
-Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
-Co-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>
 ---
  docs/oracle.md                                |  4 +-
  tests/Meitou.Tests/Oracle/OracleStateTests.cs | 76 +++++++++++++++++++
